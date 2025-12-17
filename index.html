@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyMovieReviews - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@600&family=Elms+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+    <nav>
+        <a href="index.html" class="logo">MyMovieReviews</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="archive.html">Review Archive</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Search for Movies</h1>
+    <p>Find your favorite movies and add your personal reviews!</p>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search for movies...">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="results" class="grid"></div>
+</main>
+
+<script type="module" src="js/search.js"></script>
+</body>
+</html>

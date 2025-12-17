@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyMovieReviews - Movie Details</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@600&family=Elms+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+    <nav>
+        <a href="index.html" class="logo">MyMovieReviews</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="archive.html">Review Archive</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Movie Details</h1>
+    <div id="movieDetails"></div>
+
+    <section id="reviewSection">
+        <h2>Your Review</h2>
+        <textarea id="reviewText" placeholder="Write your review..."></textarea>
+        <select id="reviewRating">
+            <option value="1">1 ★</option>
+            <option value="2">2 ★</option>
+            <option value="3">3 ★</option>
+            <option value="4">4 ★</option>
+            <option value="5">5 ★</option>
+        </select>
+        <button id="saveReviewBtn">Save Review</button>
+
+        <h3>Saved Reviews</h3>
+        <div id="savedReviews"></div>
+    </section>
+</main>
+
+<script type="module" src="js/movieDetails.js"></script>
+</body>
+</html>
